@@ -1,0 +1,1288 @@
+/* =====================================
+   SERVICE PAGE
+===================================== */
+
+.service-page {
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  background: #ffffff;
+  font-family: Arial, sans-serif;
+}
+
+/* =====================================
+   SERVICE BANNER
+===================================== */
+
+.service-page .service-banner {
+  position: relative;
+  width: 100%;
+  height: 516px;
+
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  display: flex;
+  align-items: center;
+
+  box-sizing: border-box;
+  overflow: hidden;
+}
+
+/* Dark overlay like Figma */
+
+.service-page .service-banner::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+
+  background: linear-gradient(
+    90deg,
+    rgba(0, 0, 0, 0.72) 0%,
+    rgba(0, 0, 0, 0.42) 55%,
+    rgba(0, 0, 0, 0.25) 100%
+  );
+
+  pointer-events: none;
+}
+
+/* =====================================
+   BANNER CONTENT
+===================================== */
+
+.service-page .service-banner-container {
+  position: relative;
+  z-index: 1;
+
+  width: 100%;
+  max-width: 1280px;
+  margin: 0 auto;
+
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* =====================================
+   TITLE
+===================================== */
+
+.service-page .service-banner-title {
+  margin: 0 0 12px;
+
+  color: #ffffff;
+  font-size: 56px;
+  font-weight: 300;
+  line-height: 1.2;
+  letter-spacing: -1.5px;
+}
+
+.service-page .service-banner-title strong {
+  font-weight: 700;
+}
+
+/* =====================================
+   BREADCRUMB
+===================================== */
+
+.service-page .service-breadcrumb {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+
+  color: #ffffff;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 1.5;
+}
+
+.service-page .service-dot {
+  color: #ff9900;
+  font-weight: 700;
+}
+
+.service-page .service-current {
+  color: #ff9900;
+}
+
+/* =====================================
+   RESPONSIVE
+===================================== */
+
+@media (max-width: 1350px) {
+  .service-page .service-banner-container {
+    padding-left: 6.5%;
+    padding-right: 6.5%;
+  }
+}
+
+@media (max-width: 768px) {
+  .service-page .service-banner {
+    height: 380px;
+    background-position: center;
+  }
+
+  .service-page .service-banner-container {
+    padding-left: 24px;
+    padding-right: 24px;
+  }
+
+  .service-page .service-banner-title {
+    font-size: 36px;
+    letter-spacing: -0.5px;
+  }
+
+  .service-page .service-breadcrumb {
+    gap: 7px;
+    font-size: 13px;
+  }
+}
+
+@media (max-width: 480px) {
+  .service-page .service-banner {
+    height: 320px;
+  }
+
+  .service-page .service-banner-title {
+    font-size: 29px;
+  }
+
+  .service-page .service-breadcrumb {
+    font-size: 12px;
+  }
+}
+
+
+/* Service Banner */
+.service-page .service-banner {
+  position: relative;
+  width: 100%;
+  height: 560px;
+
+  background-size: cover;
+  background-position: center center;
+  background-repeat: no-repeat;
+
+  display: flex;
+  align-items: center;
+  box-sizing: border-box;
+  overflow: hidden;
+}
+
+/* Dark overlay */
+.service-page .service-banner::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+
+  background: linear-gradient(
+    90deg,
+    rgba(0, 0, 0, 0.72) 0%,
+    rgba(0, 0, 0, 0.38) 60%,
+    rgba(0, 0, 0, 0.22) 100%
+  );
+
+  pointer-events: none;
+}
+
+/* Content alignment */
+.service-page .service-banner-container {
+  position: relative;
+  z-index: 1;
+
+  width: calc(100% - 48px);
+  max-width: 1300px;
+  margin: 0 auto;
+
+  padding: 35px 0 0;
+  box-sizing: border-box;
+}
+
+/* Heading */
+.service-page .service-banner-title {
+  margin: 0 0 12px;
+
+  color: #ffffff;
+  font-size: 72px;
+  font-weight: 300;
+  line-height: 1.15;
+  letter-spacing: -1.8px;
+}
+
+.service-page .service-banner-title strong {
+  font-weight: 700;
+}
+
+/* Breadcrumb */
+.service-page .service-breadcrumb {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+
+  color: #ffffff;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 1.5;
+}
+
+.service-page .service-dot,
+.service-page .service-current {
+  color: #ff9900;
+}
+
+/* Tablet */
+@media (max-width: 768px) {
+  .service-page .service-banner {
+    height: 400px;
+  }
+
+  .service-page .service-banner-container {
+    width: calc(100% - 48px);
+    padding-top: 20px;
+  }
+
+  .service-page .service-banner-title {
+    font-size: 38px;
+    letter-spacing: -0.5px;
+  }
+
+  .service-page .service-breadcrumb {
+    font-size: 13px;
+    gap: 7px;
+  }
+}
+
+/* Mobile */
+@media (max-width: 480px) {
+  .service-page .service-banner {
+    height: 340px;
+  }
+
+  .service-page .service-banner-title {
+    font-size: 30px;
+  }
+}
+
+
+/* SERVICE BANNER */
+
+.service-banner {
+  width: 100%;
+  height: 516px;
+  position: relative;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  display: flex;
+  align-items: center;
+  box-sizing: border-box;
+  overflow: hidden;
+}
+
+.service-banner-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    90deg,
+    rgba(0, 0, 0, 0.88) 0%,
+    rgba(0, 0, 0, 0.55) 50%,
+    rgba(0, 0, 0, 0.2) 100%
+  );
+}
+
+.service-banner-content {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  max-width: 1920px;
+  margin: 0 auto;
+  padding: 0 10.5%;
+  box-sizing: border-box;
+  color: #fff;
+}
+
+.service-banner-content h1 {
+  margin: 0 0 12px;
+  font-size: 72px;
+  line-height: 1.1;
+  font-weight: 300;
+  letter-spacing: -1.5px;
+}
+
+.service-banner-content h1 strong {
+  font-weight: 700;
+}
+
+.service-banner-content p {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 0;
+  font-size: 16px;
+}
+
+.service-dot,
+.service-active {
+  color: #ff9800;
+}
+
+/* Responsive */
+
+@media (max-width: 768px) {
+  .service-banner {
+    height: 400px;
+  }
+
+  .service-banner-content {
+    padding: 0 24px;
+  }
+
+  .service-banner-content h1 {
+    font-size: 38px;
+    letter-spacing: -0.5px;
+  }
+
+  .service-banner-content p {
+    font-size: 13px;
+  }
+}
+
+/*====================================================================================================================================*/
+
+
+/* ==========================================
+   SERVICE CONTENT - LEFT SIDEBAR
+   FIGMA REFERENCE
+========================================== */
+
+.service-sidebar {
+  width: 379px;
+  flex: 0 0 379px;
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 30px;
+  align-self: flex-start;
+  font-family: "Manrope", sans-serif;
+}
+
+/* ==========================================
+   1. SERVICES CATEGORY CARD
+========================================== */
+
+.service-category-card {
+  width: 100%;
+  height: 408.38px;
+  flex-shrink: 0;
+  background: #ffffff;
+  border: 1px solid rgba(245, 245, 245, 1);
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.04);
+  box-sizing: border-box;
+}
+
+/* Orange heading */
+
+.service-category-heading {
+  width: 100%;
+  height: 51px;
+  margin: 0;
+  padding: 0 16px;
+  display: flex;
+  align-items: center;
+  background-color: #ff9900;
+  color: #ffffff;
+  font-size: 20px;
+  font-weight: 500;
+  line-height: 1.4;
+  box-sizing: border-box;
+}
+
+/* Category links wrapper */
+
+.service-category-list {
+  width: 100%;
+  padding: 18px 31px 12px;
+  box-sizing: border-box;
+}
+
+/* Individual service link */
+
+.service-category-item {
+  width: 100%;
+  min-height: 72px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 0;
+  border-bottom: 1px solid #e8e8e8;
+  color: #858991;
+  background: transparent;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 1.5;
+  text-decoration: none;
+  box-sizing: border-box;
+}
+
+.service-category-item:last-child {
+  border-bottom: none;
+}
+
+.service-category-item span:first-child {
+  flex: 1;
+}
+
+/* Arrow */
+
+.service-category-arrow {
+  flex-shrink: 0;
+  color: #222222;
+  font-family: Arial, sans-serif;
+  font-size: 24px;
+  font-weight: 400;
+  line-height: 1;
+}
+
+.service-category-item:hover {
+  color: #ff9900;
+}
+
+.service-category-item:hover .service-category-arrow {
+  transform: translate(3px, -3px);
+}
+
+/* ==========================================
+   2. TOPLAX - NEED HELP CARD
+========================================== */
+
+.service-help-card {
+  position: relative;
+  width: 379px;
+  height: 408.38px;
+  flex-shrink: 0;
+  padding: 28px 20px;
+  border: 1px solid rgba(255, 255, 255, 0.002);
+  border-radius: 20px;
+  overflow: hidden;
+  background-color: #292522;
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  color: #ffffff;
+  font-family: "Manrope", sans-serif;
+  box-sizing: border-box;
+}
+
+/* Toplax logo */
+
+.service-help-logo {
+  display: block;
+  width: 156px;
+  height: 54px;
+  margin: 0 0 18px;
+  object-fit: contain;
+  object-position: center;
+  margin-top: 10px;
+  margin-left: 10px;
+}
+
+/* Need help heading */
+
+.service-help-card h2 {
+  margin: 0 0 8px;
+  color: #ffffff;
+  font-size: 28px;
+  font-weight: 400;
+  line-height: 1.35;
+  margin-top: 124;
+  margin-left: 10px;
+}
+
+/* Description */
+
+.service-help-description {
+  max-width: 300px;
+  margin: 0 0 22px;
+  color: #ffffff;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 1.55;
+  margin-top: 14px;
+  margin-left: 10px;
+}
+
+/* Phone and email */
+
+.service-help-contact {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  margin-top: 30px;
+  margin-left: 30px;
+  color: #ffffff;
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 1.5;
+  text-decoration: none;
+
+  backdrop-filter: blur(0px);
+  -webkit-backdrop-filter: blur(0);
+}
+
+.service-help-logo {
+  display: block;
+  width: 145px;
+  height: auto;
+  object-fit: contain;
+  margin-bottom: 24px;
+}
+
+.service-help-card h2 {
+  margin: 0 0 8px;
+  font-size: 24px;
+  line-height: 1.3;
+  font-weight: 400;
+}
+
+.service-help-contact img {
+  display: block;
+  width: 20px;
+  height: 20px;
+  flex: 0 0 20px;
+  object-fit: contain;
+}
+
+/* ==========================================
+   RESPONSIVE
+========================================== */
+
+@media (max-width: 1100px) {
+  .service-sidebar {
+    width: 320px;
+    flex-basis: 320px;
+  }
+
+  .service-category-item {
+    font-size: 14px;
+  }
+
+  .service-category-list {
+    padding-right: 20px;
+    padding-left: 20px;
+  }
+}
+
+@media (max-width: 768px) {
+  .service-sidebar {
+    width: 100%;
+    max-width: 379px;
+    flex: 0 1 379px;
+    gap: 24px;
+  }
+
+  .service-category-card,
+  .service-help-card {
+    width: 100%;
+  }
+
+  .service-category-heading {
+    font-size: 18px;
+  }
+}
+
+@media (max-width: 480px) {
+  .service-sidebar {
+    max-width: 100%;
+  }
+
+  .service-category-card {
+    height: auto;
+    min-height: 408px;
+  }
+
+  .service-category-list {
+    padding-right: 20px;
+    padding-left: 20px;
+  }
+
+  .service-category-item {
+    min-height: 68px;
+    font-size: 13px;
+  }
+
+  .service-help-card {
+    height: 408px;
+    padding: 24px 18px;
+  }
+
+  .service-help-card h2 {
+    font-size: 25px;
+  }
+
+  .service-help-description,
+  .service-help-contact {
+    font-size: 13px;
+  }
+}
+
+
+
+/* Main section: left sidebar + right content */
+.service-content-layout {
+  width: 100%;
+  max-width: 1280px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 379px minmax(0, 1fr);
+  column-gap: 24px;
+  align-items: start;
+  box-sizing: border-box;
+}
+
+/* Left side cards */
+.service-sidebar {
+  width: 379px;
+  max-width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+  align-self: start;
+  box-sizing: border-box;
+}
+
+/* Prevent right content from expanding the layout */
+.service-main-content {
+  min-width: 0;
+  width: 100%;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .service-content-layout {
+    grid-template-columns: 1fr;
+    row-gap: 30px;
+    padding: 0 16px;
+  }
+
+  .service-sidebar {
+    width: 100%;
+    max-width: 379px;
+  }
+
+  .service-main-content {
+    width: 100%;
+  }
+}
+
+
+
+/* Main layout below the banner */
+.service-content-layout {
+  width: calc(100% - 80px);
+  max-width: 1280px;
+  margin: 110px auto 0;
+  display: grid;
+  grid-template-columns: 379px minmax(0, 1fr);
+  column-gap: 30px;
+  align-items: start;
+  box-sizing: border-box;
+}
+
+/* Left column */
+.service-sidebar {
+  width: 379px;
+  max-width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 60px;
+  align-items: stretch;
+  box-sizing: border-box;
+}
+
+/* Right column */
+.service-main-content {
+  min-width: 0;
+  width: 100%;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .service-content-layout {
+    width: calc(100% - 32px);
+    grid-template-columns: minmax(0, 1fr);
+    row-gap: 30px;
+    margin-top: 24px;
+  }
+
+  .service-sidebar {
+    width: 100%;
+    max-width: 379px;
+  }
+}
+
+
+/*===========================================================================================================================================*/
+
+
+
+/* ========================================
+   RIGHT SIDE SERVICE CONTENT
+======================================== */
+
+.service-main-content {
+  width: 100%;
+  max-width: 851px;
+  min-width: 0;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Robot image */
+
+.robotic-image {
+  display: block;
+  width: 100%;
+  height: 570px;
+  object-fit: cover;
+  border-radius: 40px;
+  margin: 0 0 42px;
+}
+
+/* Description paragraphs */
+
+.service-description {
+  width: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+.service-description p {
+  margin: 0 0 28px;
+  color: #818489;
+  font-family: "Manrope", sans-serif;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 27.2px;
+  letter-spacing: 0;
+}
+
+/* ========================================
+   WHY CHOOSE ROBOTICS SERVICES
+======================================== */
+
+.robotics-choose {
+  width: 100%;
+  margin: 28px 0 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.robotics-choose h2 {
+  margin: 0 0 20px;
+  color: #242424;
+  font-family: "Manrope", sans-serif;
+  font-size: 48px;
+  font-weight: 400;
+  line-height: 1.25;
+  letter-spacing: -1px;
+}
+
+.robotics-choose h2 strong {
+  font-weight: 700;
+}
+
+.robotics-intro {
+  width: 100%;
+  margin: 0 0 42px;
+  color: #818489;
+  font-family: "Manrope", sans-serif;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 27.2px;
+  letter-spacing: 0;
+}
+
+/* Four feature cards - two columns */
+
+.robotics-features {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  column-gap: 32px;
+  row-gap: 0;
+  width: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+.robotics-feature {
+  min-width: 0;
+  min-height: 246px;
+  padding: 0 0 22px;
+  margin: 0;
+  border-bottom: 1px solid #e7e7e7;
+  box-sizing: border-box;
+}
+
+.robotics-feature:nth-child(n + 3) {
+  padding-top: 32px;
+}
+
+.robotics-feature img {
+  display: block;
+  width: 50px;
+  height: 50px;
+  object-fit: contain;
+  object-position: left center;
+  margin: 0 0 24px;
+}
+
+.robotics-feature h3 {
+  margin: 0 0 16px;
+  color: #252525;
+  font-family: "Manrope", sans-serif;
+  font-size: 20px;
+  font-weight: 600;
+  line-height: 1.4;
+}
+
+.robotics-feature p {
+  margin: 0;
+  color: #818489;
+  font-family: "Manrope", sans-serif;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 27.2px;
+  letter-spacing: 0;
+}
+
+/* ========================================
+   RESPONSIVE
+======================================== */
+
+@media (max-width: 768px) {
+  .robotic-image {
+    height: auto;
+    aspect-ratio: 1.5 / 1;
+    border-radius: 24px;
+    margin-bottom: 28px;
+  }
+
+  .service-description p {
+    font-size: 14px;
+    line-height: 24px;
+    margin-bottom: 20px;
+  }
+
+  .robotics-choose {
+    margin-top: 24px;
+  }
+
+  .robotics-choose h2 {
+    font-size: 32px;
+    line-height: 1.3;
+    letter-spacing: -0.5px;
+    margin-bottom: 16px;
+  }
+
+  .robotics-intro {
+    font-size: 14px;
+    line-height: 24px;
+    margin-bottom: 28px;
+  }
+
+  .robotics-features {
+    column-gap: 20px;
+  }
+
+  .robotics-feature {
+    min-height: 230px;
+  }
+
+  .robotics-feature img {
+    margin-bottom: 18px;
+  }
+
+  .robotics-feature h3 {
+    font-size: 17px;
+    margin-bottom: 12px;
+  }
+
+  .robotics-feature p {
+    font-size: 13px;
+    line-height: 22px;
+  }
+}
+
+@media (max-width: 480px) {
+  .robotics-features {
+    grid-template-columns: 1fr;
+  }
+
+  .robotics-feature,
+  .robotics-feature:nth-child(n + 3) {
+    min-height: auto;
+    padding: 24px 0;
+  }
+
+  .robotics-choose h2 {
+    font-size: 28px;
+  }
+}
+
+
+/*=========================================================================================================================================*/
+
+
+
+/* =====================================
+   PLANNING & STRATEGY
+===================================== */
+
+.planning-section {
+  width: 100%;
+  max-width: 851px;
+  margin-top: 60px;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Manrope", sans-serif;
+}
+
+/* Heading */
+
+.planning-title {
+  margin: 0 0 20px;
+  color: #252525;
+  font-size: 48px;
+  font-weight: 400;
+  line-height: 1.25;
+  letter-spacing: -1.2px;
+}
+
+.planning-title strong {
+  font-weight: 700;
+}
+
+/* Description */
+
+.planning-description {
+  max-width: 851px;
+  margin: 0 0 24px;
+  color: #898c94;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 27.2px;
+}
+
+/* Tick list: 3 columns, 2 rows */
+
+.planning-features {
+  width: 100%;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  column-gap: 24px;
+  row-gap: 18px;
+  margin: 0 0 40px;
+}
+
+.planning-feature {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-width: 0;
+  color: #292929;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 24px;
+  white-space: nowrap;
+}
+
+.planning-feature img {
+  display: block;
+  width: 24px;
+  height: 24px;
+  flex: 0 0 24px;
+  object-fit: contain;
+}
+
+/* Two main images */
+
+.planning-images {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 32px;
+  width: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+.planning-image {
+  display: block;
+  width: 100%;
+  height: 394px;
+  object-fit: cover;
+  border-radius: 40px;
+}
+
+/* Tablet */
+
+@media (max-width: 1100px) {
+  .planning-section {
+    max-width: 100%;
+  }
+
+  .planning-title {
+    font-size: 40px;
+  }
+
+  .planning-features {
+    column-gap: 14px;
+  }
+
+  .planning-feature {
+    font-size: 14px;
+    gap: 8px;
+  }
+
+  .planning-images {
+    gap: 20px;
+  }
+
+  .planning-image {
+    height: auto;
+    aspect-ratio: 410.5 / 394.08;
+  }
+}
+
+/* Mobile */
+
+@media (max-width: 600px) {
+  .planning-section {
+    margin-top: 40px;
+  }
+
+  .planning-title {
+    font-size: 32px;
+    letter-spacing: -0.5px;
+  }
+
+  .planning-description {
+    font-size: 14px;
+    line-height: 24px;
+  }
+
+  .planning-features {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    column-gap: 12px;
+    row-gap: 16px;
+    margin-bottom: 28px;
+  }
+
+  .planning-feature {
+    font-size: 12px;
+    line-height: 18px;
+    white-space: normal;
+  }
+
+  .planning-feature img {
+    width: 20px;
+    height: 20px;
+    flex-basis: 20px;
+  }
+
+  .planning-images {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .planning-image {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 410.5 / 394.08;
+    border-radius: 28px;
+  }
+}
+
+
+/*============================================================================================================================================*/
+
+
+
+/* =========================================
+   FAQ SECTION — FIGMA MATCH
+========================================= */
+
+.service-faq {
+  width: 100%;
+  max-width: 915px;
+  margin-top: 48px;
+  margin-bottom: 100px;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Manrope", sans-serif;
+}
+
+/* FAQ Heading */
+
+.service-faq-title {
+  margin: 0 0 42px;
+  color: #242424;
+  font-size: 52px;
+  font-weight: 400;
+  line-height: 1.2;
+  letter-spacing: -1.3px;
+}
+
+.service-faq-title strong {
+  font-weight: 700;
+}
+
+/* FAQ Questions Layout */
+
+.faq-list {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+  width: 100%;
+}
+
+/* Default Closed Question */
+
+.faq-item {
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  box-sizing: border-box;
+  background: #ffffff;
+  border: 1px solid #e7e7e7;
+  border-radius: 12px;
+}
+
+/* Question Row */
+
+.faq-item summary {
+  min-height: 59px;
+  padding: 15px 22px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  box-sizing: border-box;
+
+  color: #292929;
+  font-size: 21px;
+  font-weight: 600;
+  line-height: 1.4;
+
+  cursor: pointer;
+  list-style: none;
+}
+
+.faq-item summary::-webkit-details-marker {
+  display: none;
+}
+
+/* Arrow */
+
+.faq-arrow {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+
+  color: #222222;
+  font-size: 25px;
+  font-weight: 400;
+  line-height: 1;
+
+  transition: transform 0.2s ease;
+}
+
+.faq-item[open] .faq-arrow {
+  transform: rotate(180deg);
+}
+
+/* Answer Text */
+
+.faq-item > p {
+  margin: 0;
+  padding: 20px 21px 22px;
+  border-top: 1px solid rgba(255, 255, 255, 0.22);
+
+  color: #ffffff;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 1.8;
+}
+
+/* Expanded Orange Question */
+
+.faq-item[open] {
+  background: #ff9900;
+  border-color: #ff9900;
+  border-radius: 12px;
+}
+
+.faq-item[open] summary {
+  color: #ffffff;
+}
+
+.faq-item[open] .faq-arrow {
+  color: #ffffff;
+}
+
+/* Responsive */
+
+@media (max-width: 1100px) {
+  .service-faq {
+    max-width: 100%;
+  }
+
+  .service-faq-title {
+    font-size: 42px;
+    margin-bottom: 30px;
+  }
+
+  .faq-list {
+    gap: 22px;
+  }
+
+  .faq-item summary {
+    font-size: 18px;
+  }
+}
+
+@media (max-width: 600px) {
+  .service-faq {
+    margin-top: 30px;
+  }
+
+  .service-faq-title {
+    font-size: 30px;
+    letter-spacing: -0.5px;
+    margin-bottom: 24px;
+  }
+
+  .faq-list {
+    gap: 16px;
+  }
+
+  .faq-item summary {
+    min-height: 54px;
+    padding: 14px;
+    font-size: 15px;
+  }
+
+  .faq-item > p {
+    padding: 14px;
+    font-size: 14px;
+  }
+}
+

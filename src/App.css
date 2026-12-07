@@ -1,0 +1,47 @@
+:root {
+  --factory-orange: #ff9800;
+  --factory-charcoal: #222222;
+  --factory-text: #262626;
+  --factory-muted: #85898c;
+  --factory-surface: #f5f5f5;
+  --factory-content-width: 1320px;
+}
+
+.app {
+  width: 100%;
+  min-height: 100vh;
+  overflow-x: clip;
+  background: #fff;
+}
+
+.main-content,
+.main-content > * {
+  width: 100%;
+  min-width: 0;
+  margin: 0;
+}
+
+img {
+  max-width: 100%;
+}
+
+button,
+a,
+input,
+textarea {
+  -webkit-tap-highlight-color: transparent;
+}
+
+:focus-visible {
+  outline: 3px solid rgba(255, 152, 0, .55);
+  outline-offset: 3px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    scroll-behavior: auto !important;
+    animation-duration: .01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: .01ms !important;
+  }
+}

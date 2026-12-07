@@ -1,0 +1,179 @@
+
+.navbar {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 101px;
+  z-index: 10;
+
+  background: rgba(12, 18, 17, 0.12);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  box-sizing: border-box;
+}
+
+.navbar-container {
+  width: 100%;
+  max-width: 1920px;
+  height: 100%;
+  margin: 0 auto;
+  padding: 0 7.2%;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 30px;
+  box-sizing: border-box;
+}
+
+.navbar-logo {
+  display: flex;
+  align-items: center;
+  flex-shrink: 0;
+}
+
+.navbar-logo img {
+  width: 186px;
+  height: 50px;
+  object-fit: contain;
+}
+
+.navbar-menu {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 10px;
+  height: 100%;
+  white-space: nowrap;
+}
+
+.navbar-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+
+  padding: 9px 10px;
+  color: #ffffff;
+  text-decoration: none;
+
+  font-family: "Manrope", sans-serif;
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 1.4;
+
+  border: 1px solid transparent;
+  box-sizing: border-box;
+}
+
+.navbar-link:hover,
+.navbar-link.active {
+  color: #ff9800;
+}
+
+.navbar-chevron {
+  width: 7px;
+  height: 7px;
+  border-right: 1px solid #ffffff;
+  border-bottom: 1px solid #ffffff;
+  transform: rotate(45deg) translateY(-2px);
+  flex-shrink: 0;
+}
+
+.pages-icon {
+  width: 12px;
+  height: 12px;
+  object-fit: contain;
+}
+
+.navbar-phone {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  padding-left: 6px;
+
+  color: #ffffff;
+  text-decoration: none;
+  white-space: nowrap;
+
+  font-family: "Manrope", sans-serif;
+  font-size: 16px;
+  font-weight: 500;
+}
+
+.navbar-phone img {
+  width: 18px;
+  height: 18px;
+  object-fit: contain;
+}
+
+@media (max-width: 1200px) {
+  .navbar-container {
+    padding: 0 3%;
+    gap: 15px;
+  }
+
+  .navbar-logo img {
+    width: 150px;
+  }
+
+  .navbar-menu {
+    gap: 2px;
+  }
+
+  .navbar-link,
+  .navbar-phone {
+    font-size: 13px;
+  }
+
+  .navbar-link {
+    padding: 8px 6px;
+  }
+}
+
+
+
+.navbar-dropdown {
+  position: relative;
+}
+
+.dropdown-menu {
+  display: none;
+  position: absolute;
+  top: 100%;
+  left: 0;
+  min-width: 160px;
+  padding: 10px 0;
+  background: #ffffff;
+  border-radius: 4px;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.15);
+  z-index: 1000;
+}
+
+.navbar-dropdown:hover .dropdown-menu,
+.navbar-dropdown:focus-within .dropdown-menu {
+  display: flex;
+  flex-direction: column;
+}
+
+.dropdown-menu a {
+  padding: 12px 18px;
+  color: #222222;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.dropdown-menu a:hover {
+  color: #ff9900;
+  background: #f5f5f5;
+}
+
+
+/* Accessible mobile navigation */
+.navbar-toggle{display:none;width:44px;height:44px;padding:10px;border:1px solid rgba(255,255,255,.45);border-radius:8px;background:rgba(15,20,18,.35);align-items:center;justify-content:center;flex-direction:column;gap:5px;z-index:12}
+.navbar-toggle span{display:block;width:20px;height:2px;background:#fff;border-radius:2px;transition:transform .2s ease,opacity .2s ease}
+.navbar-toggle.is-open span:first-child{transform:translateY(7px) rotate(45deg)}
+.navbar-toggle.is-open span:nth-child(2){opacity:0}
+.navbar-toggle.is-open span:last-child{transform:translateY(-7px) rotate(-45deg)}
+@media(max-width:900px){.navbar{height:82px}.navbar-container{padding:0 5%;}.navbar-logo img{width:150px;height:44px}.navbar-toggle{display:flex}.navbar-menu{display:none;position:absolute;top:81px;left:0;right:0;height:auto;padding:18px 5% 24px;background:#202722;box-shadow:0 16px 28px rgba(0,0,0,.22);align-items:stretch;flex-direction:column;gap:4px;white-space:normal}.navbar-menu.is-open{display:flex}.navbar-link{justify-content:flex-start;padding:12px 8px;font-size:15px}.navbar-dropdown{width:100%}.dropdown-menu{position:static;box-shadow:none;border-radius:8px;margin:4px 0 8px 10px}.navbar-dropdown:hover .dropdown-menu{display:flex}.navbar-phone{padding:12px 8px;font-size:15px}}
+@media(max-width:420px){.navbar-logo img{width:130px}.navbar{height:74px}.navbar-menu{top:73px}}
